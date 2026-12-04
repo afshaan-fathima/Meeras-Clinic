@@ -2,6 +2,8 @@
 
 An interactive, story-driven Python learning experience that explores testing, boundary cases, edge cases, assertions, and unit tests through a clinic hand-washing mystery.
 
+**Live Demo:** https://meeras-clinic.vercel.app
+
 ## Overview
 
 Dr. Meera's Clinic puts learners in the role of the doctor's new helper. After judging five kids' hands by eye and discovering that clean-looking hands can still carry germs, learners meet a Sink Checker that tells kids "Well done!" or "Wash again." The checker seems to work, yet kids keep getting sick.
